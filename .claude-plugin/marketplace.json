@@ -33,8 +33,8 @@
       "source": {
         "source": "github",
         "repo": "android/skills",
-        "ref": "v1.0.20",
-        "sha": "bf68e2d66a992a1e6aeb7e9263293cc23fcbf475"
+        "ref": "v1.0.28",
+        "sha": "8e780adf75c24cefcd8d0f239c4b9cd0a4227724"
       },
       "homepage": "https://github.com/android/skills",
       "license": "Apache-2.0",
